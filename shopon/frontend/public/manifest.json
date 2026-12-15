@@ -1,0 +1,9 @@
+{
+  "name": "SHOPON Live Shopping",
+  "short_name": "SHOPON",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FF2D78",
+  "icons": []
+}
